@@ -137,13 +137,12 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Opportunity": {
+		"validate": "arka360.arka360.api.arka360_integration.create_lead_in_arka360",
+		"on_update": "arka360.arka360.api.arka360_integration.create_design_for_new_quotes",
+	}
+}
 
 # Scheduled Tasks
 # ---------------
