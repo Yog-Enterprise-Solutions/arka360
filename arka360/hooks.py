@@ -241,3 +241,22 @@ doc_events = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+fixtures = [
+     {
+        "dt": "Custom Field",
+        "filters": [
+            [
+                "module", "in", ["Arka360"]
+            ]
+        ]
+    },
+
+     {
+        "dt": "Property Setter",
+        "filters": [
+            [
+                "module", "in", ["Arka360"]
+            ]
+        ]
+    }
+]
